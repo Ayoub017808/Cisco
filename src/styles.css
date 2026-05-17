@@ -1,0 +1,29 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@theme {
+  --font-arabic: "Noto Sans Arabic", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  font-family: var(--font-arabic);
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.device-card { 
+  transition: all 0.2s ease; 
+  border: 1px solid #e2e8f0; 
+} 
+.strategy-badge { 
+  background: #ecfdf5; 
+  color: #065f46; 
+  border: 1px solid #a7f3d0; 
+} 
+.simulation-step { 
+  border-right: 3px solid #10b981; 
+} 
+.vision-gradient { 
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%); 
+}
